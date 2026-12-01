@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Alexandra Arce
 
-<!--
-**alexaarce/alexaarce** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build AI agents and apps that solve real problems, and I share clean, reusable versions of them here so anyone can learn from them. AI for non-engineers: practical tools you can clone, understand and adapt without being a developer.
 
-Here are some ideas to get you started:
+Based in Madrid. I work in Spanish, English and Italian.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What you'll find here
+- Clean versions of the AI tools I actually use, with sample data and simple setup.
+- Agent and skills experiments built with Claude Code and local LLMs.
+
+### Currently
+- Building my own local AI setup with open-source models.
+- Hosting the podcast [Fantásticas Sin Excusas](https://fantasticassinexcusas.com/).
+
+Find me on [LinkedIn](https://www.linkedin.com/in/alexandra-arce-amador/) · Website: [fantasticassinexcusas.com](https://fantasticassinexcusas.com/)
